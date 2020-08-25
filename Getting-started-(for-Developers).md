@@ -1,6 +1,6 @@
 Although SoftDocLinker has been developed with easy extendability in mind, it is still neccessary to have some general understanding how SoftDocLinker has been designed and how it works. This developer documentation focusses on providing basic information how SoftDocLinker can be extended to fit specific needs, what you need to know to contribute to SoftDocLinker and some advices regarding practices that you might apply to keep the code consistent.
 
-## Features from developers for developers
+## SoftDocLinker in a nutshell
 Here is a short list why extending and using SoftDocLinker is a joy for developers:
  * Strict types by using TypeScript
  * Adherering to a modern ECMAScript standard (ES2019) and using modern features

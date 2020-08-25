@@ -1,1 +1,1 @@
-SoftDocLinker - Collect and present your projects and their documentations. Created with ❤️ by its contributors.
+SoftDocLinker - Collect and showcase your projects and their documentations. Created with ❤️ by its contributors.

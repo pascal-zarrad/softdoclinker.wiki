@@ -9,4 +9,4 @@
 
 ### Developers
 
-[Technologies](Technologies)
+[Technologies](Getting-started-(for-Developers))

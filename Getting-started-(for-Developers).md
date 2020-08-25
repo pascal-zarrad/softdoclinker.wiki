@@ -4,7 +4,7 @@ Although SoftDocLinker has been developed with easy extendability in mind, it is
 Here is a short list why extending and using SoftDocLinker is a joy for developers:
  * Strict types by using TypeScript
  * Adherering to a modern ECMAScript standard (ES2019) and using modern features
- * Data processing layer is strictly separated from view (View accesses data layer, but data layer/logic never accesses view)
+ * THe data processing layer is strictly separated from the view logic
  * Modern component based frontend (VueJS)
  * Huge flexibility by using dependency injection and allowing overrides at a predefined location (InversifyJS)
  * Overriding things in the first place isn't great, so almost everything that matters is observable through an event
